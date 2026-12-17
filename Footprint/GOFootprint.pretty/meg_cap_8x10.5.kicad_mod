@@ -62,12 +62,12 @@
   (pad "2" smd roundrect (at 3.64 0.035) (size 4.4 2.5) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.1) (tstamp 24adc223-60f0-4497-98a3-d664c5a13280))
   (pad "2" thru_hole circle (at 0.783015 -2.215063 60) (size 2 2) (drill 1) (layers *.Cu *.Mask) (tstamp 52993c55-48a5-4744-9dbb-f7eb4807ee61))
   (pad "2" thru_hole circle (at 2.872144 2) (size 2 2) (drill 1) (layers *.Cu *.Mask) (tstamp e8858172-31ad-4b9d-9cff-5ab15d2d3f69))
-  (model "${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Radial_D12.5mm_H25.0mm_P5.00mm.wrl" hide
+  (model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Radial_D12.5mm_H25.0mm_P5.00mm.step" hide
     (offset (xyz 0.75 2.25 0))
     (scale (xyz 1 1 1))
     (rotate (xyz 0 0 120))
   )
-  (model "${KICAD6_3DMODEL_DIR}/Capacitor_SMD.3dshapes/CP_Elec_8x10.5.wrl"
+  (model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/CP_Elec_8x10.5.step"
     (offset (xyz 0 0 0))
     (scale (xyz 1 1 1))
     (rotate (xyz 0 0 0))

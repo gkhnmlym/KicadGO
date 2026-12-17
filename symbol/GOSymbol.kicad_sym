@@ -19842,7 +19842,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "GoFootprint:RELAY_JQ1P-5V-F"
+		(property "Footprint" "GOFootprint:RELAY_JQ1P-5V-F"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26285,7 +26285,7 @@
 				)
 			)
 		)
-		(property "Footprint" "GOFOOTPRINT:DBV6"
+		(property "Footprint" "GOFootprint:DBV6"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27460,7 +27460,7 @@
 				)
 			)
 		)
-		(property "Footprint" "GoFootprint:RD3024"
+		(property "Footprint" "GOFootprint:RD3024"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33791,7 +33791,7 @@
 				)
 			)
 		)
-		(property "Footprint" "GOFOOTPRINT:SOT-23-6-DBV_TEX"
+		(property "Footprint" "GOFootprint:SOT-23-6-DBV_TEX"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34039,7 +34039,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "TPS54331DR:SOIC127P599X175-8N"
+		(property "Footprint" "GOFootprint:SOIC127P599X175-8N"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

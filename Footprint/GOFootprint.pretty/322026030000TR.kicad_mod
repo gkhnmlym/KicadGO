@@ -414,7 +414,7 @@
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(uuid "9d71834d-db03-4c52-844b-8b4ba98e818a")
 	)
-	(model "${M3_3D}/3220-26-0300-00.step"
+	(model "${GO_3D}/3220-26-0300-00-TR.stp"
 		(offset
 			(xyz 0 -0.03 0.34)
 		)

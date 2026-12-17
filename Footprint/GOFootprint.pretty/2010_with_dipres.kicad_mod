@@ -47,7 +47,7 @@
   (pad "1" smd roundrect (at -2.25 0) (size 1.35 2.65) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.185185) (tstamp ede82a11-8f5c-4b80-9a2f-e6845171235f))
   (pad "2" smd roundrect (at 2.25 0) (size 1.35 2.65) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.185185) (tstamp 3bfe518e-5ed2-4867-9e5b-08cfa7fb6ff5))
   (pad "2" thru_hole circle (at 3.87 0) (size 2 2) (drill 1) (layers *.Cu *.Mask) (tstamp 84c2ef8b-e7c5-4b1d-b4b8-a2afa75822dd))
-  (model "${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_2010_5025Metric.wrl"
+  (model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_2010_5025Metric.step"
     (offset (xyz 0 0 0))
     (scale (xyz 1 1 1))
     (rotate (xyz 0 0 0))

@@ -19,7 +19,7 @@
   (pad "2" thru_hole circle (at 26.15 -3.65) (size 3 3) (drill 1.6) (layers *.Cu *.Mask) (tstamp c040fca7-83ca-4963-98a1-edcfa0a6d8d9))
   (pad "3" thru_hole circle (at 11.05 -23.65) (size 3 3) (drill 1.6) (layers *.Cu *.Mask) (tstamp e06e8aa7-e153-48c0-a9d1-a19b5089c920))
   (pad "4" thru_hole circle (at 21.25 -23.65) (size 3 3) (drill 1.6) (layers *.Cu *.Mask) (tstamp 0a152b35-cee2-4ae5-98f7-8023305fb425))
-  (model "D:/Mert_CRYSTAL/Hardware_Design/3D models/Trafo EI30 HAHN single.stp"
+  (model "${GO_3D}/Trafo EI30 HAHN single.stp"
     (offset (xyz 0.25 0 0))
     (scale (xyz 1 1 1))
     (rotate (xyz -90 0 90))

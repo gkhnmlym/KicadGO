@@ -38,7 +38,7 @@
   (pad "2" smd roundrect (at 3.375 -1.9) (size 4.1 2.4) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25) (tstamp a83a235d-576c-48eb-9022-fbc159363fcd))
   (pad "3" smd roundrect (at -3.95 2.025) (size 4.25 2.45) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25) (tstamp cf41fd9c-43f2-4657-a43a-6edb7e51b65d))
   (pad "4" smd roundrect (at -3.9 -1.9) (size 4.35 2.4) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25) (tstamp 148186ed-71ea-4d82-abdc-258470b6b9a6))
-  (model "D:/Mert_CRYSTAL/Hardware_Design/3D models/MB10S--3DModel-STEP-56544.STEP"
+  (model "${GO_3D}/MB10S--3DModel-STEP-56544.STEP"
     (offset (xyz 0 0 0))
     (scale (xyz 1 1 1))
     (rotate (xyz 90 180 90))

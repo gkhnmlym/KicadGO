@@ -362,7 +362,7 @@
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(uuid "58fdc127-60f0-4ada-8189-b983cff6bdac")
 	)
-	(model "C:/Users/ghost/Documents/GitHub/KicadGO/3dmodels_/52746-1070.stp"
+	(model "${GO_3D}/52746-1070.stp"
 		(offset
 			(xyz 0 2.099999873 0.09999999999)
 		)

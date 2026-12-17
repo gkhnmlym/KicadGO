@@ -298,7 +298,7 @@
 		(remove_unused_layers no)
 		(uuid "54f7b67b-a33b-4e67-bec8-d4df27a037ed")
 	)
-	(model "C:/Users/ghost/Documents/GitHub/KicadGO/3dmodels_/LM324N.stp"
+	(model "${GO_3D}/LM324N.stp"
 		(offset
 			(xyz 0 0 0)
 		)

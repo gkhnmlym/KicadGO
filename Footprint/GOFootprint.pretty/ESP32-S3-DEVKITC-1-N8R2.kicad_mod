@@ -600,7 +600,7 @@
 		(solder_mask_margin 0.102)
 		(uuid "cbf67010-003d-4b30-9782-185284925ec5")
 	)
-	(model "C:/Users/ghost/Documents/GitHub/KicadGO/3dmodels_/ESP32-S3-DEVKITC-1-N8R2.step"
+	(model "${GO_3D}/ESP32-S3-DEVKITC-1-N8R2.step"
 		(offset
 			(xyz 0 0 0)
 		)
